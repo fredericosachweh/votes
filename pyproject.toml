@@ -1,0 +1,20 @@
+[project]
+name = "votes"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "black>=25.11.0",
+    "pandas>=2.3.3",
+    "pre-commit>=4.4.0",
+    "pytest>=8.0.0",
+    "ruff>=0.14.5",
+]
+
+[tool.black]
+exclude = '''
+/(
+    |.histories|.venv|.pytest_cache|__pycache__  # Add this line to exclude .histories
+)/
+'''
